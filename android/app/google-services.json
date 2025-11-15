@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "285076720344",
+    "project_id": "custom-notification-system",
+    "storage_bucket": "custom-notification-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:285076720344:android:0a47d285d195b0818be5ad",
+        "android_client_info": {
+          "package_name": "com.example.custon_notification_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZsuiX-QhlMRmvdVoVuWmW4S8gLsNksn0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
